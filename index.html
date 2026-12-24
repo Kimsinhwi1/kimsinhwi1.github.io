@@ -18,6 +18,7 @@ img{display:block;width:100%;height:auto}
 .project{display:block;text-decoration:none}
 .project .wrap,.hero .wrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,56px);align-items:center}
 .project:nth-of-type(even) .wrap{grid-template-columns:7fr 5fr}.project:nth-of-type(even) img{order:-1}
+.project .copy{padding-block:36px}
 .project h2{font-size:clamp(28px,3.4vw,42px);font-weight:800}.project p,.hero p{margin-top:16px}.project span{display:inline-block;margin-top:24px;font-weight:700;border-bottom:3px solid}
 .project:hover span{border-bottom-width:6px}.meta{font-size:15px}
 .hero h1{font-size:clamp(32px,4.2vw,52px);font-weight:800}.hero .copy{padding-block:32px}.lead{font-size:19px}
@@ -34,7 +35,7 @@ section img{border:1px solid var(--line);border-radius:10px;max-width:620px}
 .compare{display:grid;gap:26px}.compare h3{font-size:18px;margin-bottom:10px}.row{display:grid;grid-template-columns:30px minmax(0,440px) 84px;gap:12px;align-items:center;margin-top:7px}
 .cells{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.cells i{height:24px;border-radius:4px;background:#dfe4ea}.cells .hit{background:var(--bad)}.row b:last-child{white-space:nowrap}
 footer{border-top:1px solid var(--line)}
-@media(max-width:760px){.project .wrap,.project:nth-of-type(even) .wrap,.hero .wrap,section .wrap{grid-template-columns:minmax(0,1fr)}.project .wrap{gap:0;padding-bottom:36px}.project img,.project:nth-of-type(even) img{order:-1}.project .copy{padding-top:16px}
+@media(max-width:760px){.project .wrap,.project:nth-of-type(even) .wrap,.hero .wrap,section .wrap{grid-template-columns:minmax(0,1fr)}.project .wrap{gap:0;padding-bottom:36px}.project img,.project:nth-of-type(even) img{order:-1}.project .copy{padding-block:16px 0}
 .hero .wrap{gap:0}.hero .copy{padding-block:28px 8px}.figures{grid-template-columns:1fr;gap:24px;padding-block:32px}section .wrap{padding-block:32px}.flow{grid-template-columns:1fr}.flow ol{display:grid;gap:26px;justify-items:start}.flow li+li::before{left:20px;top:-17px;transform:rotate(135deg)}.flow b:not(:first-child){margin-top:14px}}
 </style></head><body>
 <header><div class="wrap"><a href="#">김신휘</a><a href="https://github.com/Kimsinhwi1">GitHub</a></div></header>
