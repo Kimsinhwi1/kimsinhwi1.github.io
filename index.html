@@ -10,6 +10,7 @@ body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 "Pretendard Variabl
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
 header .wrap,footer .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center;padding-block:20px}
 a{color:inherit;text-underline-offset:5px}header a,footer a{display:inline-block;padding-block:8px;text-decoration:none;font-weight:700}header a:hover,footer a:hover{text-decoration:underline}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 24px}
 a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 h1,h2,h3,p,ul,ol,figure{margin:0}h1,h2,h3{line-height:1.22;letter-spacing:-.025em;text-wrap:balance}
 .intro{padding-block:clamp(40px,7vw,88px)}.intro h1{font-size:clamp(34px,5.4vw,60px);font-weight:800;max-width:13em}.intro p{margin-top:20px;font-size:19px;color:var(--soft);max-width:34em}
@@ -38,9 +39,9 @@ footer{border-top:1px solid var(--line)}
 @media(max-width:760px){.project .wrap,.project:nth-of-type(even) .wrap,.hero .wrap,section .wrap{grid-template-columns:minmax(0,1fr)}.project .wrap{gap:0;padding-bottom:36px}.project img,.project:nth-of-type(even) img{order:-1}.project .copy{padding-block:16px 0}
 .hero .wrap{gap:0}.hero .copy{padding-block:28px 8px}.figures{grid-template-columns:1fr;gap:24px;padding-block:32px}section .wrap{padding-block:32px}.flow{grid-template-columns:1fr}.flow ol{display:grid;gap:26px;justify-items:start}.flow li+li::before{left:20px;top:-17px;transform:rotate(135deg)}.flow b:not(:first-child){margin-top:14px}}
 </style></head><body>
-<header><div class="wrap"><a href="#">김신휘</a><a href="https://github.com/Kimsinhwi1">GitHub</a></div></header>
+<header><div class="wrap"><a href="#">김신휘</a><nav><a href="mailto:th280140@gmail.com">이메일</a><a href="https://github.com/Kimsinhwi1">GitHub</a></nav></div></header>
 <main id="app"></main>
-<footer><div class="wrap"><span>김신휘 포트폴리오</span><a href="https://github.com/Kimsinhwi1">GitHub</a></div></footer>
+<footer><div class="wrap"><span>김신휘 포트폴리오</span><nav><a href="mailto:th280140@gmail.com">th280140@gmail.com</a><a href="https://github.com/Kimsinhwi1">GitHub</a></nav></div></footer>
 <noscript>이 사이트를 보려면 JavaScript를 켜 주세요.</noscript>
 <script src="projects.js"></script>
 <script>
