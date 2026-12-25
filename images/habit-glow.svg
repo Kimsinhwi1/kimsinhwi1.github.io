@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Pretendard,'Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<rect width="960" height="600" fill="#ffc4d6"/>
+<path d="M0 600 C130 600 180 150 340 150 S520 420 660 420 S860 600 960 600Z" fill="#f79ab8"/>
+<path d="M0 600 C130 600 180 150 340 150 S520 420 660 420 S860 600 960 600" fill="none" stroke="#5b1734" stroke-width="7"/>
+<g><circle cx="115" cy="473" r="17" fill="#5b1734"/><circle cx="340" cy="150" r="17" fill="#5b1734"/></g>
+<rect x="44" y="286" width="230" height="122" rx="20" fill="#fff"/><text x="70" y="330" font-size="21" fill="#4b5563">힘든 날</text><text x="70" y="374" font-size="30" font-weight="800" fill="#5b1734">하나만 해요</text>
+<rect x="214" y="30" width="252" height="92" rx="20" fill="#fff"/><text x="240" y="66" font-size="21" fill="#4b5563">기운 나는 날</text><text x="240" y="102" font-size="28" font-weight="800" fill="#5b1734">목표에 도전</text>
+<rect x="580" y="54" width="290" height="600" rx="38" fill="#3a0f22"/><rect x="594" y="68" width="262" height="600" rx="26" fill="#fff"/>
+<text x="620" y="122" font-size="21" fill="#4b5563">오늘 컨디션</text>
+<g><circle cx="634" cy="158" r="14" fill="#d6336c"/><circle cx="676" cy="158" r="14" fill="#d6336c"/><circle cx="718" cy="158" r="14" fill="#f3d3de"/><circle cx="760" cy="158" r="14" fill="#f3d3de"/><circle cx="802" cy="158" r="14" fill="#f3d3de"/></g>
+<text x="620" y="226" font-size="26" font-weight="800" fill="#3a0f22">오늘의 계획</text>
+<g font-size="22" fill="#3a0f22"><rect x="614" y="250" width="222" height="70" rx="14" fill="#fdeaf0"/><text x="634" y="293">습관 1개만 하기</text><rect x="614" y="334" width="222" height="70" rx="14" fill="#fdeaf0"/><text x="634" y="377">가벼운 스트레칭</text><rect x="614" y="418" width="222" height="70" rx="14" fill="#fdeaf0"/><text x="634" y="461" font-size="20">쉬는 것도 성장이에요</text></g>
+</svg>

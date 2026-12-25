@@ -52,7 +52,7 @@ const wrap=(...kids)=>el("div",{className:"wrap"},...kids);
 const pic=p=>el("img",{src:p.image,alt:p.imageAlt});
 function paint(n,p){n.style.setProperty("--c",p.color);n.style.setProperty("--k",p.ink);return n}
 const chat=c=>el("div",{className:"chat"},...c.map(m=>el("div",{className:m.who==="손님"?"me":m.bad?"bad":"ok"},text("b",m.who),m.text)));
-const flow=f=>el("div",{className:"flow"},...f.flatMap(r=>[text("b",r.name),el("ol",{},...r.steps.map(s=>text("li",s,s.includes("코드")?"key":"")))]));
+const flow=f=>el("div",{className:"flow"},...f.flatMap(r=>[text("b",r.name),el("ol",{},...r.steps.map(s=>text("li",s,/코드|사람/.test(s)?"key":"")))]));
 const compare=c=>el("div",{className:"compare"},...c.rows.map(r=>el("div",{},text("h3",r.label),...r.values.map((v,i)=>
   el("div",{className:"row"},text("b",c.names[i]),el("div",{className:"cells",ariaHidden:"true"},...Array.from({length:10},(_,k)=>el("i",{className:k<v?"hit":""}))),text("b",v?v+"번 뚫림":"모두 막음"))))));
 const section=s=>el("section",{},wrap(text("h2",s.title),el("div",{},...(s.body||[]).map(t=>text("p",t)),s.chat&&chat(s.chat),s.flow&&flow(s.flow),s.compare&&compare(s.compare),

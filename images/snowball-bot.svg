@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Pretendard,'Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<rect width="960" height="600" fill="#a9dcf7"/>
+<path d="M0 600 C160 380 430 360 600 440 S860 560 960 600Z" fill="#fff"/>
+<circle cx="250" cy="196" r="124" fill="#fff" stroke="#12384f" stroke-width="8"/><path d="M176 150 q50 -54 120 -40 M160 214 q14 62 74 80" fill="none" stroke="#a9dcf7" stroke-width="12" stroke-linecap="round"/>
+<text x="250" y="208" text-anchor="middle" font-size="34" font-weight="800" fill="#12384f">계좌 하나</text>
+<g font-weight="700" font-size="24" fill="#fff" text-anchor="middle"><rect x="456" y="56" width="444" height="64" rx="14" fill="#12384f"/><text x="678" y="97">반등 노리기 몫</text><rect x="456" y="134" width="444" height="64" rx="14" fill="#1f6d94"/><text x="678" y="175">구간 매매 몫</text><rect x="456" y="212" width="444" height="64" rx="14" fill="#12384f"/><text x="678" y="253">나눠 사기 몫</text><rect x="456" y="290" width="444" height="64" rx="14" fill="#1f6d94"/><text x="678" y="331">직접 산 코인</text></g>
+<g><rect x="80" y="444" width="430" height="110" rx="20" fill="#12384f"/><text x="110" y="488" font-size="22" fill="#cdeaf8">팔기 전에 코드가 확인</text><text x="110" y="528" font-size="28" font-weight="800" fill="#fff">남의 몫은 빼고 팝니다</text></g>
+</svg>

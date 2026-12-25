@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Pretendard,'Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<rect width="960" height="600" fill="#2c2f77"/>
+<g font-weight="700" font-size="24" fill="#1d2050">
+<g><rect x="60" y="60" width="330" height="96" rx="20" fill="#fff"/><text x="88" y="100">가치 투자자</text><text x="88" y="134" fill="#0a7a4b">매수</text></g>
+<g><rect x="60" y="180" width="330" height="96" rx="20" fill="#fff"/><text x="88" y="220">성장 투자자</text><text x="88" y="254" fill="#0a7a4b">매수</text></g>
+<g><rect x="60" y="300" width="330" height="96" rx="20" fill="#fff"/><text x="88" y="340">역발상 투자자</text><text x="88" y="374" fill="#8a5a00">관망</text></g>
+<g><rect x="60" y="420" width="330" height="96" rx="20" fill="#fff"/><text x="88" y="460">위험 담당</text><text x="88" y="494" fill="#d92f2f">회피</text></g></g>
+<g fill="none" stroke="#a9afff" stroke-width="5"><path d="M390 108 C450 108 440 270 500 280"/><path d="M390 228 C440 228 440 280 500 285"/><path d="M390 348 C440 348 440 300 500 295"/><path d="M390 468 C450 468 440 310 500 300"/></g>
+<rect x="500" y="96" width="400" height="404" rx="26" fill="#fff"/>
+<text x="534" y="152" font-size="22" fill="#4b5563">매수 추천</text><text x="534" y="202" font-size="38" font-weight="800" fill="#1d2050">예시 종목 3주</text>
+<text x="534" y="252" font-size="23" fill="#1d2050">매수 2 · 관망 1 · 회피 1</text><path d="M534 282 H866" stroke="#d8dce1" stroke-width="2"/>
+<text x="534" y="326" font-size="23" font-weight="700" fill="#1d2050">결정은 사람이 합니다</text>
+<rect x="534" y="358" width="158" height="82" rx="14" fill="#0a7a4b"/><text x="613" y="409" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">승인</text>
+<rect x="708" y="358" width="158" height="82" rx="14" fill="#e6e8ee"/><text x="787" y="409" text-anchor="middle" font-size="28" font-weight="800" fill="#1d2050">거절</text>
+<path d="M650 418 l0 84 l20 -18 l16 36 l18 -8 l-16 -35 l27 -2 z" fill="#17202a" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" font-family="Pretendard,'Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<rect width="960" height="600" fill="#ff8a5c"/>
+<rect x="50" y="70" width="560" height="186" rx="22" fill="#fff"/>
+<text x="82" y="116" font-size="21" fill="#4b5563">직원이 쓴 글</text>
+<text x="82" y="162" font-size="26" font-weight="700" fill="#17202a">010-1234-5678,</text><text x="82" y="198" font-size="26" font-weight="700" fill="#17202a">hana@example.com 에게</text><text x="82" y="234" font-size="26" font-weight="700" fill="#17202a">보낼 사과 메일 써줘</text>
+<rect x="0" y="286" width="960" height="34" fill="#17202a"/><g fill="#ff8a5c"><rect x="60" y="298" width="60" height="10"/><rect x="160" y="298" width="60" height="10"/><rect x="260" y="298" width="60" height="10"/><rect x="660" y="298" width="60" height="10"/><rect x="760" y="298" width="60" height="10"/><rect x="860" y="298" width="60" height="10"/></g>
+<rect x="650" y="110" width="250" height="170" rx="20" fill="#17202a"/><text x="775" y="172" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">검사</text><text x="775" y="212" text-anchor="middle" font-size="22" fill="#fff">가리기 · 막기</text><text x="775" y="244" text-anchor="middle" font-size="22" fill="#fff">경고 · 기록</text>
+<rect x="350" y="350" width="560" height="186" rx="22" fill="#fff"/>
+<text x="382" y="396" font-size="21" fill="#4b5563">AI가 받는 글</text>
+<rect x="382" y="414" width="196" height="36" rx="6" fill="#17202a"/><text x="480" y="440" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">전화번호 가림</text><text x="584" y="442" font-size="26" font-weight="700" fill="#17202a">,</text>
+<rect x="604" y="414" width="170" height="36" rx="6" fill="#17202a"/><text x="689" y="440" text-anchor="middle" font-size="21" font-weight="700" fill="#fff">이메일 가림</text><text x="786" y="442" font-size="26" font-weight="700" fill="#17202a">에게</text>
+<text x="382" y="496" font-size="26" font-weight="700" fill="#17202a">보낼 사과 메일 써줘</text>
+</svg>
